@@ -1,0 +1,9 @@
+build/
+.template/
+*.o
+*.out
+*.exe
+
+image/post/*.png
+image/profile/*.png
+!image/profile/default_profile_photo.png

@@ -1,0 +1,74 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTMS</title>
+  <link rel="stylesheet" type="text/css" href="/styles">
+  <link rel="icon" href="/favicon.ico" type="image/png">
+</head>
+
+<body style="text-align: center; background-color: #9AC9CF;">
+  <img src=" /utms.png" alt="utms" style="border-radius: 8px; position: relative;"><br>
+  <form action="/login" method="post" style="position: absolute;top: 58%;left: 44.5%;">
+    <label for="username">Username :</label><br>
+    <input type="text" name="username" placeholder="Enter your username"></input><br><br>
+    <label for="password">Password :</label><br>
+    <input type="password" name="password" placeholder="Enter your password"></input><br>
+    <button type="submit" class="green">Login</button>
+  </form>
+
+</html>
+</body>
+
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTMS</title>
+  <link rel="stylesheet" type="text/css" href="/styles">
+  <link rel="icon" href="/favicon.ico" type="image/png">
+  <style>
+    body {
+      text-align: center;
+      background-color: #9AC9CF;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      position: relative;
+      display: inline-block;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image {
+      width: 100%;
+      max-width: 1500px;
+      display: block;
+      margin-top: 0px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img src="/utms.png" alt="utms" class="image">
+    <div class="form-overlay">
+      <form action="/login" method="post">
+        <label for="username">Username :</label>
+        <input type="text" name="username" placeholder="Enter your username">
+        <label for="password">Password :</label>
+        <input type="password" name="password" placeholder="Enter your password">
+        <button type="submit" class="green">Login</button>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

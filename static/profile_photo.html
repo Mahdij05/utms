@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/styles">
+    <title>Edit Profile Photo</title>
+</head>
+
+<body style="text-align: center;">
+    <div class="navbar">
+        <a href="/logout" class="red">Logout</a>
+        <a href="/main_page">Return</a>
+    </div>
+    <div>
+        <h2>Edit Profile Photo</h2>
+        <form action="/new_profile_photo" method="post" enctype="multipart/form-data">
+            Set New profile photo:<br><br>
+            <label for="image">Choose a file</label><br>
+            <input type="file" id="image" name="image" required /><br>
+            <button type="submit" class="blue">Upload</button><br><br>
+        </form>
+        <form action="/remove_profile_photo" method="post">
+            <label for="remove">Remove current profile photo:</label><br>
+            <button type="submit" id="remove" class="red">Remove profile photo</button>
+        </form>
+    </div>
+</body>
+
+</html>

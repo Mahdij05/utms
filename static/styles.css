@@ -1,0 +1,233 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.user-info,
+.user-actions {
+    margin-top: 20px;
+}
+
+a {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+
+a.red {
+    background-color: #dc3545;
+}
+
+a.red:hover {
+    background-color: #c82333;
+}
+
+button.red {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.red:hover {
+    background-color: #c82333;
+}
+
+button.blue {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.blue:hover {
+    background-color: #0056b3;
+}
+
+button.green {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button.green:hover {
+    background-color: #218838;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+textarea {
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    width: 80%;
+    max-width: 300px;
+    font-size: 16px;
+    text-align: center;
+}
+
+input[type=text]:focus,
+input[type=email]:focus,
+input[type=password]:focus,
+textarea:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+input[type=text]:disabled,
+input[type=email]:disabled,
+input[type=password]:disabled,
+textarea:disabled {
+    background-color: #f0f0f0;
+    cursor: not-allowed;
+}
+
+input[type=file] {
+    display: none;
+}
+
+label[for=image] {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #e2e2e2;
+    outline-style: solid;
+    outline-color: rgb(121, 121, 121);
+    outline-width: 1px;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+label[for=image]:hover {
+    background-color: #919191;
+}
+
+.post-image {
+    max-width: 100%;
+    width: auto;
+    max-height: 400px;
+    display: block;
+    margin: 10px auto;
+}
+
+.profile-image {
+    border-radius: 50%;
+    width: auto;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+}
+
+table {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 12px 15px;
+    border: 1px solid #dee2e6;
+    text-align: center;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+td {
+    font-size: 16px;
+    color: #333;
+}
+
+
+.form-overlay {
+    position: absolute;
+    top: 50%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.form-overlay label,
+.form-overlay input,
+.form-overlay button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.form-overlay input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-overlay button {
+    padding: 10px;
+    background-color: #458899;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 70px;
+    margin-left: 78px;
+    cursor: pointer;
+}
+
+.form-overlay button:hover {
+    padding: 10px;
+    background-color: #2a535e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

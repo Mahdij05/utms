@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Delete Course</title>
+    <link rel="stylesheet" type="text/css" href="/styles">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="/logout" class="red">Logout</a>
+        <a href="/main_page">Return</a>
+    </div>
+    <form action="/delete_course" method="post">
+        <label for="course_id">Enter Course ID:</label><br>
+        <input type="text" name="course_id"></input><br>
+        <button type="submit" class="red">Delete</button>
+    </form>
+</body>
+
+</html>
